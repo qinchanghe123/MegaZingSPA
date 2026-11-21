@@ -704,6 +704,31 @@
     }
 
 .store-photo figcaption{position:absolute;left:12px;bottom:12px;z-index:3;padding:7px 10px;border-radius:999px;background:rgba(5,18,15,.72);color:#fff;font-size:.65rem;font-weight:700;letter-spacing:.06em;backdrop-filter:blur(8px)}
+
+    /* Client feedback: price rows and official service details */
+    .special-price-list,.menu-price-list{display:grid;gap:7px;margin-top:12px}
+    .special-price-row,.menu-price-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 11px;border-radius:12px;background:#f6f1e8;border:1px solid rgba(185,145,84,.20)}
+    .special-price-row b,.menu-price-row b{font-size:.82rem;color:var(--ink)}
+    .special-price-row span,.menu-price-row span{font-weight:900;color:var(--green);white-space:nowrap}
+    .special-price-row del,.menu-price-row del{font-size:.7rem;color:#8a8176;margin-right:5px;font-weight:600}
+    .technique-list{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 15px}
+    .technique-list span{font-size:.7rem;font-weight:800;letter-spacing:.02em;padding:7px 9px;border-radius:999px;background:#f4efe6;color:#315048;border:1px solid rgba(37,76,65,.11)}
+    .service-note{margin-top:12px;padding:11px 12px;border-radius:12px;background:#f7f2e9;color:#5f5a52;font-size:.74rem;line-height:1.55}
+    .visit-info-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(185,145,84,.25);border:1px solid rgba(185,145,84,.25);border-radius:18px;overflow:hidden;margin-top:28px}
+    .visit-info-strip div{background:#fff;padding:16px;text-align:center;font-size:.78rem;font-weight:850;color:var(--green)}
+    .faq-a strong{color:var(--green)}
+    @media(max-width:620px){
+      .special-price-row,.menu-price-row{padding:7px 8px;gap:5px}
+      .special-price-row b,.menu-price-row b{font-size:.64rem;line-height:1.2}
+      .special-price-row span,.menu-price-row span{font-size:.72rem}
+      .special-price-row del,.menu-price-row del{display:block;font-size:.58rem;line-height:1.1;margin-right:0}
+      .technique-list{gap:4px;margin:8px 0 10px}
+      .technique-list span{font-size:.56rem;padding:5px 6px}
+      .service-note{font-size:.61rem;padding:8px 9px;margin-top:8px}
+      .visit-info-strip{grid-template-columns:1fr;margin-top:20px}
+      .visit-info-strip div{padding:11px 10px;font-size:.7rem}
+    }
+
 </style>
 </head>
 <body>
@@ -773,36 +798,41 @@
 <section aria-label="Manager's Special Offers" class="section specials" id="specials">
 <div class="container">
 <div class="specials-head reveal">
-<div>
-<div class="eyebrow">Manager’s Special Offers</div>
-<h2 class="section-title">Featured spa experiences at special pricing.</h2>
-</div>
-<p class="specials-note">These promotional prices reflect the latest information provided by Mega Zing SPA. Please confirm current promotional pricing when calling to book.</p>
+<div><div class="eyebrow">Manager’s Special Offers</div><h2 class="section-title">Massage favorites and spa packages at special pricing.</h2></div>
+<p class="specials-note">Only promotions with specific pricing supplied by Mega Zing SPA are shown here. Please confirm current promotional pricing when calling to book.</p>
 </div>
 <div class="specials-grid">
-<article class="special-card reveal">
+<article class="special-card featured reveal">
 <div class="special-media"><img alt="Private massage room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835736360_10.jpg"/><span class="special-badge">Manager’s Special</span></div>
+<div class="special-body"><h3>Signature Full Body Massage</h3><p>Traditional Eastern techniques meet Western massage methods, with pressure adjusted to guest comfort.</p><div class="special-price-list"><div class="special-price-row"><b>60 Minutes</b><span><del>$80</del> $65</span></div><div class="special-price-row"><b>75 Minutes</b><span><del>$100</del> $80</span></div><div class="special-price-row"><b>90 Minutes</b><span><del>$120</del> $95</span></div></div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Private massage room for Full Back Massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835727790_7.jpg"/><span class="special-badge">Special</span></div>
+<div class="special-body"><h3>Full Back Massage</h3><p>Focused work for the upper, middle and lower back, shoulders and areas around the shoulder blades.</p><div class="special-pricing"><span class="regular-price">Regular $100</span><span class="special-price">$80</span></div><div class="service-note">60 Minutes</div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Private massage room for Targeted Massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835894317_12.jpg"/><span class="special-badge">Special</span></div>
+<div class="special-body"><h3>Targeted Massage</h3><p>Concentrated massage work on selected areas of muscle tension. Includes complimentary massage cream enhancement valued at $10.</p><div class="special-pricing"><span class="regular-price">Regular $120</span><span class="special-price">$100</span></div><div class="service-note">60 Minutes</div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Massage room for Combo B at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835891281_11.jpg"/><span class="special-badge">Combo Special</span></div>
+<div class="special-body"><h3>Combo B</h3><p>60-minute Full Body Massage plus 30-minute Foot Reflexology.</p><div class="special-pricing"><span class="regular-price">Regular $110</span><span class="special-price">$85</span></div><div class="service-note">90 Minutes</div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Massage room for Combo C at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835732207_8.jpg"/><span class="special-badge">Combo Special</span></div>
+<div class="special-body"><h3>Combo C</h3><p>45-minute Full Body Massage plus 30-minute Foot Reflexology.</p><div class="special-pricing"><span class="regular-price">Regular $95</span><span class="special-price">$75</span></div><div class="service-note">75 Minutes</div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Massage and Table Shower room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835896732_1.jpg"/><span class="special-badge">Spa Package</span></div>
 <div class="special-body"><h3>60-Min Massage + Table Shower</h3><p>60-minute Signature Full Body Massage followed by a refreshing Table Shower. Full Body Scrub is not included.</p><div class="special-pricing"><span class="regular-price">Regular $115</span><span class="special-price">$105</span></div></div>
 </article>
 <article class="special-card featured reveal">
-<div class="special-media"><img alt="Table Shower room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835896732_1.jpg"/><span class="special-badge">Featured Special</span></div>
+<div class="special-media"><img alt="Dedicated Table Shower room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835896732_1.jpg"/><span class="special-badge">Featured Special</span></div>
 <div class="special-body"><h3>Massage + Table Shower + Full Body Scrub</h3><p>60-minute Signature Full Body Massage, refreshing Table Shower and Full Body Scrub.</p><div class="special-pricing"><span class="regular-price">Regular $130</span><span class="special-price">$120</span></div></div>
 </article>
 <article class="special-card reveal">
-<div class="special-media"><img alt="Private massage treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835729426_9.jpg"/><span class="special-badge">Extended Spa Experience</span></div>
+<div class="special-media"><img alt="Private treatment room for extended spa package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835729426_9.jpg"/><span class="special-badge">Extended Spa Experience</span></div>
 <div class="special-body"><h3>90-Min Massage + Table Shower + Body Scrub</h3><p>90-minute Signature Full Body Massage with refreshing Table Shower and Full Body Scrub.</p><div class="special-pricing"><span class="regular-price">Regular $160</span><span class="special-price">$150</span></div></div>
-</article>
-<article class="special-card reveal">
-<div class="special-media"><img alt="Mega Zing SPA private massage room" loading="lazy" src="https://img.dingliuads.com/file/1794835727790_7.jpg"/><span class="special-badge">Massage Add-On</span></div>
-<div class="special-body"><h3>Foot Scrub</h3><p>Gentle exfoliation to help remove dead skin cells and soften rough areas of the feet. Massage appointment required.</p><div class="special-pricing"><span class="regular-price">Regular $25</span><span class="special-price">$15</span></div></div>
-</article>
-<article class="special-card reveal">
-<div class="special-media"><img alt="Mega Zing SPA massage room" loading="lazy" src="https://img.dingliuads.com/file/1794835894317_12.jpg"/><span class="special-badge">Massage Add-On</span></div>
-<div class="special-body"><h3>Back Scrub</h3><p>Refreshing exfoliation to help smooth rough areas of the back. Massage appointment required.</p><div class="special-pricing"><span class="regular-price">Regular $35</span><span class="special-price">$20</span></div></div>
-</article>
-<article class="special-card reveal">
-<div class="special-media"><img alt="Couples massage room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835878686_2.jpg"/><span class="special-badge">Couples Feature</span></div>
-<div class="special-body"><h3>Couples Massage</h3><p>Relax together in one of our dedicated couples’ rooms. Call for current session options, availability and pricing.</p><div class="special-pricing"><span></span><span class="special-price" style="font-size:1.35rem">Call for Pricing</span></div></div>
 </article>
 </div>
 <div class="special-actions reveal"><a class="btn btn--dark" href="#services">View All Services &amp; Pricing</a><a class="btn btn--gold" href="tel:+19099665588">Call 909-966-5588</a></div>
@@ -913,33 +943,32 @@
 <section class="section services-menu" id="services">
 <div class="container">
 <div class="services-head reveal">
-<div><div class="eyebrow">Services &amp; Pricing</div><h2 class="section-title">Explore our massage, body care and spa experiences.</h2></div>
-<div><p class="section-copy">Choose a service, review the available timing and pricing, then call us directly to confirm availability.</p><a class="btn btn--gold" href="tel:+19099665588" style="margin-top:16px">Call 909-966-5588</a></div>
+<div><div class="eyebrow">Services &amp; Pricing</div><h2 class="section-title">Professional massage, body care and spa experiences.</h2></div>
+<div><p class="section-copy">Review official service details, timing and pricing, then call us directly to confirm availability and current promotions.</p><a class="btn btn--gold" href="tel:+19099665588" style="margin-top:16px">Call 909-966-5588</a></div>
 </div>
-<div class="service-disclaimer reveal"><strong>Pricing note:</strong> Manager’s Special and Table Shower / Scrub prices below are taken directly from the latest pricing information provided. For massage, Combo and beauty services where no current standalone price was supplied, the website displays “Call for Current Pricing” rather than inventing a price.</div>
+<div class="service-disclaimer reveal"><strong>Pricing note:</strong> Prices are displayed only where Mega Zing SPA supplied a specific service time and price. Recommendation-only services without confirmed pricing are presented without an invented price. Please call to confirm current promotions and availability.</div>
 <nav aria-label="Service categories" class="category-nav reveal">
 <a href="#massage-menu">Massage</a><a href="#specialty-menu">Specialty Massage</a><a href="#combo-menu">Combo Massage</a><a href="#table-shower-menu">Table Shower</a><a href="#scrub-menu">Body Scrub</a><a href="#beauty-menu">Beauty Care</a><a href="#packages-menu">Spa Packages</a>
 </nav>
 <section class="service-category" id="massage-menu">
-<div class="service-category-head reveal"><div><div class="eyebrow">Massage</div><h3>Signature Full Body Massage</h3></div><p>Our Signature Full Body Massage combines traditional Chinese massage techniques with modern Western massage methods for a personalized relaxation experience.</p></div>
+<div class="service-category-head reveal"><div><div class="eyebrow">Professional Massage Services</div><h3>Traditional Eastern Techniques Meet Western Massage Therapy</h3></div><p>Our therapists may combine different techniques according to each guest’s needs, preferences and comfort.</p></div>
 <div class="menu-grid">
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private massage room for 60-minute full body massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835736360_10.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Signature Massage</span><h4>60-Minute Signature Full Body Massage</h4><p>A full-body massage session for guests who want a complete hour of relaxation in a private treatment room.</p><div class="menu-facts"><span class="menu-duration">60 Minutes</span><span class="menu-price"><small>Price</small>Call</span></div><a class="call-inline" href="tel:+19099665588">Call for Current Pricing →</a></div></article>
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private massage room for 90-minute full body massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835729426_9.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Extended Massage</span><h4>90-Minute Signature Full Body Massage</h4><p>An extended full-body massage experience for guests who prefer additional time to relax and unwind.</p><div class="menu-facts"><span class="menu-duration">90 Minutes</span><span class="menu-price"><small>Price</small>Call</span></div><a class="call-inline" href="tel:+19099665588">Call for Current Pricing →</a></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private massage room for Signature Full Body Massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835736360_10.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Signature Full Body Massage</span><h4>Eastern Traditions + Western Massage Methods</h4><p>Traditional Chinese massage may include pressing, acupressure, kneading, rubbing, rolling and rhythmic movements. Swedish Massage uses long, smooth strokes and gentle kneading. Deep Tissue Massage uses slower movements and firmer, controlled pressure. Warm oil supports smooth, comfortable massage movements.</p><div class="technique-list"><span>Traditional Chinese Massage</span><span>Swedish Massage</span><span>Deep Tissue Massage</span><span>Warm Oil Massage</span><span>Complimentary Hot Stone Enhancement</span></div><div class="menu-price-list"><div class="menu-price-row"><b>60 Minutes</b><span><del>$80</del> $65</span></div><div class="menu-price-row"><b>75 Minutes</b><span><del>$100</del> $80</span></div><div class="menu-price-row"><b>90 Minutes</b><span><del>$120</del> $95</span></div></div><div class="service-note">Warm stones may be incorporated into body massage services at no additional charge. This is a complimentary enhancement, not a complete Hot Stone Massage treatment.</div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private massage room for Full Back Massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835727790_7.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Full Back Massage</span><h4>Specialized Back &amp; Shoulder Massage</h4><p>Focuses primarily on the upper, middle and lower back, shoulders and muscles surrounding the shoulder blades. Techniques may combine traditional Chinese pressing and kneading with Western deep tissue methods.</p><div class="menu-price-list"><div class="menu-price-row"><b>60 Minutes</b><span><del>$100</del> $80</span></div></div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private massage room for Targeted Massage at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835894317_12.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Targeted Massage</span><h4>Focused Muscle Relief</h4><p>Designed for guests who want concentrated massage work on selected areas such as the neck, shoulders, upper back or lower back. Pressure and areas of focus are adjusted according to guest preference and comfort.</p><div class="menu-price-list"><div class="menu-price-row"><b>60 Minutes</b><span><del>$120</del> $100</span></div></div><div class="service-note">Includes a complimentary massage cream enhancement valued at $10. Intended for muscle relaxation and comfort, not medical treatment.</div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Comfortable room for Foot Massage and Reflexology at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835732207_8.jpg"/><span class="room-label">Foot Massage Area</span></div><div class="menu-card-body"><span class="menu-kicker">Foot Massage &amp; Reflexology</span><h4>Warm Foot Soak + Reflexology</h4><p>The treatment begins with a warm foot soak. Guests enjoy 40 minutes of Foot Massage &amp; Reflexology followed by 20 minutes of Head, Neck &amp; Back Massage.</p><div class="menu-price-list"><div class="menu-price-row"><b>60 Minutes</b><span>$50</span></div></div><div class="service-note">40 Minutes Foot Massage &amp; Reflexology + 20 Minutes Head, Neck &amp; Back Massage.</div></div></article>
 </div>
 </section>
 <section class="service-category" id="specialty-menu">
-<div class="service-category-head reveal"><div><div class="eyebrow">Specialty Massage</div><h3>Special experiences, including couples’ rooms.</h3></div><p>Couples massage is one of our featured experiences, with dedicated two-bed rooms designed for guests who want to relax together.</p></div>
-<div class="couples-feature reveal"><div class="couples-feature-media"><img alt="Couples massage room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835878686_2.jpg"/></div><div class="couples-feature-copy"><div class="eyebrow">Featured Specialty</div><h4>Couples Massage</h4><p>Enjoy your massage together in one of our dedicated couples’ rooms. Mega Zing Spa has three beautifully decorated couples’ rooms designed to create a warm, comfortable atmosphere.</p><p>Session options and current pricing were not included in the latest pricing text, so please call for details.</p><a class="btn btn--gold" href="tel:+19099665588" style="align-self:flex-start;margin-top:12px">Call for Couples Massage</a></div></div>
-<div class="menu-grid" style="margin-top:18px">
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Warm couples treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835888629_3.jpg"/><span class="room-label">Couples Room</span></div><div class="menu-card-body"><span class="menu-kicker">Couples Experience</span><h4>Couples Massage</h4><p>A shared massage experience in a private two-bed treatment room.</p><div class="menu-facts"><span class="menu-duration">Call for session options</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Private treatment room for foot reflexology at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835732207_8.jpg"/><span class="room-label">Private Treatment Room</span></div><div class="menu-card-body"><span class="menu-kicker">Foot Care</span><h4>One Hour Foot Reflexology</h4><p>A 60-minute foot-focused relaxation service listed by Mega Zing SPA.</p><div class="menu-facts"><span class="menu-duration">60 Minutes</span><span class="menu-price"><small>Price</small>Call</span></div><a class="call-inline" href="tel:+19099665588">Call for Current Pricing →</a></div></article>
-</div>
+<div class="service-category-head reveal"><div><div class="eyebrow">Specialty Massage</div><h3>Couples Massage</h3></div><p>Couples massage is one of our specialties. Mega Zing SPA features three private couples massage rooms for two guests to enjoy treatments together.</p></div>
+<div class="couples-feature reveal"><div class="couples-feature-media"><img alt="Couples massage room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835878686_2.jpg"/></div><div class="couples-feature-copy"><div class="eyebrow">Featured Specialty</div><h4>Relax Together in a Private Couples Room</h4><p>Our dedicated two-bed rooms provide a comfortable and relaxing environment for two guests to enjoy their treatments together.</p><p>Advance reservations are highly recommended for couples massage. A specific current price was not supplied in the client’s pricing feedback, so no price is displayed here.</p><a class="btn btn--gold" href="tel:+19099665588" style="align-self:flex-start;margin-top:12px">Call for Couples Massage</a></div></div>
 </section>
 <section class="service-category" id="combo-menu">
-<div class="service-category-head reveal"><div><div class="eyebrow">Combo Massage</div><h3>Combo massage options.</h3></div><p>Combo A and Combo B are established Mega Zing SPA service options. Please call for the latest package details and current standalone pricing.</p></div>
+<div class="service-category-head reveal"><div><div class="eyebrow">Body &amp; Foot Combo Massage</div><h3>Three clearly priced combination options.</h3></div><p>Choose from back massage, full-body massage and foot reflexology combinations with the timing and pricing supplied by Mega Zing SPA.</p></div>
 <div class="menu-grid">
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Massage room for One Hour Combo A at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835894317_12.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Combo Massage</span><h4>One Hour Combo A</h4><p>A 60-minute combo treatment. Current component details and standalone price should be confirmed by phone.</p><div class="menu-facts"><span class="menu-duration">60 Minutes</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Massage room for 90 Minutes Combo B at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835891281_11.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Extended Combo</span><h4>90 Minutes Combo B</h4><p>An extended 90-minute combo treatment. Current component details and standalone price should be confirmed by phone.</p><div class="menu-facts"><span class="menu-duration">90 Minutes</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Massage room for Combo A at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835894317_12.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Combo A</span><h4>Back Massage + Foot Massage</h4><p>30 Minutes Back Massage with Warm Oil + 30 Minutes Foot Massage.</p><div class="menu-price-list"><div class="menu-price-row"><b>60 Minutes</b><span>$65</span></div></div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Massage room for Combo B at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835891281_11.jpg"/><span class="room-label">Private Massage Room</span></div><div class="menu-card-body"><span class="menu-kicker">Combo B</span><h4>Full Body Massage + Foot Reflexology</h4><p>60 Minutes Full Body Massage + 30 Minutes Foot Reflexology.</p><div class="menu-price-list"><div class="menu-price-row"><b>90 Minutes</b><span><del>$110</del> $85</span></div></div></div></article>
+<article class="menu-card reveal"><div class="menu-card-media"><img alt="Massage room for Combo C at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835732207_8.jpg"/><span class="room-label">Private Treatment Room</span></div><div class="menu-card-body"><span class="menu-kicker">Combo C</span><h4>Full Body Massage + Foot Reflexology</h4><p>45 Minutes Full Body Massage + 30 Minutes Foot Reflexology.</p><div class="menu-price-list"><div class="menu-price-row"><b>75 Minutes</b><span><del>$95</del> $75</span></div></div></div></article>
 </div>
 </section>
 <section class="service-category" id="table-shower-menu">
@@ -1062,28 +1091,17 @@
 </section>
 <section class="section" id="faq">
 <div class="container faq-grid">
-<div class="reveal">
-<div class="eyebrow">FAQ</div>
-<h2 class="section-title">Helpful details before you visit.</h2>
-<p class="section-copy">For policies or health-related questions not covered by the provided information, call the spa directly.</p>
-</div>
+<div class="reveal"><div class="eyebrow">FAQ</div><h2 class="section-title">Helpful Information Before Your Visit</h2><p class="section-copy">We want every guest to enjoy a comfortable, relaxing and pleasant experience at Mega Zing SPA.</p><div class="visit-info-strip"><div>Free Parking</div><div>Walk-ins Welcome · Subject to Availability</div><div>Appointments Recommended</div></div></div>
 <div class="faq-list reveal">
-<div class="faq-item">
-<button aria-expanded="false" class="faq-q"><span>How early should I arrive?</span><span>+</span></button>
-<div class="faq-a"><div><p>A specific arrival-time policy was not provided. Calling ahead is the best way to confirm whether you should arrive early for your visit.</p></div></div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-q"><span>Can I get a massage if I have an injury?</span><span>+</span></button>
-<div class="faq-a"><div><p>If you have an injury or health concern, contact the spa before your visit and follow the guidance of your healthcare professional when appropriate.</p></div></div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-q"><span>What is your cancellation policy?</span><span>+</span></button>
-<div class="faq-a"><div><p>The current cancellation policy was not included in the provided materials. Please call Mega Zing SPA at 909-966-5588 to confirm it.</p></div></div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-q"><span>Is there parking available?</span><span>+</span></button>
-<div class="faq-a"><div><p>Parking details were not included in the provided materials. Please call the spa for the most current parking information.</p></div></div>
-</div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Do you offer free parking and wheelchair accessibility?</span><span>+</span></button><div class="faq-a"><div><p><strong>Yes.</strong> We offer plenty of convenient, free parking. Accessible parking spaces and a wheelchair-accessible route are available within the same building complex.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Do I need an appointment? Are walk-ins welcome?</span><span>+</span></button><div class="faq-a"><div><p>Appointments are recommended and given priority. Walk-ins are also welcome, subject to therapist and room availability. Please call <a href="tel:+19099665588">(909) 966-5588</a> to schedule your appointment.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>What if I arrive late for my appointment?</span><span>+</span></button><div class="faq-a"><div><p>We kindly ask all guests to arrive on time. If you expect to be more than 5 minutes late, please call us. If you arrive more than 15 minutes late without notifying us, your appointment may be canceled. Late arrivals may result in a shortened service depending on availability.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>What is your cancellation policy?</span><span>+</span></button><div class="faq-a"><div><p>We understand that plans sometimes change. If you need to cancel or reschedule your appointment, please notify us as early as possible. Your consideration allows us to better accommodate other guests.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Do you offer couples massage?</span><span>+</span></button><div class="faq-a"><div><p>Yes. Couples massage is one of our specialties. Mega Zing SPA features three private couples massage rooms, providing a comfortable and relaxing environment for two guests to enjoy their treatments together. Advance reservations are highly recommended.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Can I request a specific massage therapist?</span><span>+</span></button><div class="faq-a"><div><p>Absolutely. If you have a preferred massage therapist, please let us know when making your appointment. We will do our best to accommodate your request based on therapist availability. We recommend booking in advance.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>How early should I arrive?</span><span>+</span></button><div class="faq-a"><div><p>We recommend arriving approximately 5 minutes before your appointment to allow time for check-in and discussing your massage preferences.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>What services do you offer?</span><span>+</span></button><div class="faq-a"><div><p>Mega Zing SPA offers massage, spa and beauty treatments including Swedish Massage, Deep Tissue Massage, Focus Massage, Couples Massage, Table Shower, Body &amp; Foot Scrub, and Facial &amp; Beauty Treatments. Please explore our Services &amp; Pricing section for details or call <a href="tel:+19099665588">(909) 966-5588</a> for assistance.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Can I get a massage if I have an injury?</span><span>+</span></button><div class="faq-a"><div><p>If you have an injury or health concern, please contact the spa before your visit and follow the guidance of your healthcare professional when appropriate. Massage services are intended for relaxation and comfort and are not medical treatment.</p></div></div></div>
 </div>
 </div>
 </section>
