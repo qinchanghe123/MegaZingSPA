@@ -729,6 +729,67 @@
       .visit-info-strip div{padding:11px 10px;font-size:.7rem}
     }
 
+
+
+    /* Nov 27 client update: Facial & Skin Care */
+    .facial-intro { max-width:900px; margin:0 0 26px; color:var(--muted); }
+    .facial-card-steps { display:grid; gap:7px; margin:13px 0 16px; }
+    .facial-card-step { padding:9px 10px; border-radius:12px; background:#f7f3ec; border:1px solid rgba(185,145,84,.16); font-size:.72rem; color:#5d6b65; line-height:1.45; }
+    .facial-card-step b { color:var(--green); }
+    .facial-detail { margin-top:22px; border-radius:28px; overflow:hidden; background:#0d2821; color:#fff; }
+    .facial-detail-head { display:grid; grid-template-columns:.9fr 1.1fr; min-height:430px; }
+    .facial-detail-media { min-height:430px; }
+    .facial-detail-media img { width:100%; height:100%; object-fit:cover; }
+    .facial-detail-copy { padding:clamp(30px,5vw,58px); display:flex; flex-direction:column; justify-content:center; }
+    .facial-detail-copy .eyebrow { color:var(--gold-2); }
+    .facial-detail-copy h4 { font-family:"Cormorant Garamond",serif; font-size:clamp(2.35rem,4vw,3.9rem); line-height:.96; margin:0 0 16px; }
+    .facial-detail-copy p { color:rgba(255,255,255,.68); }
+    .facial-price-box { margin-top:20px; padding:18px 20px; border-radius:18px; display:flex; justify-content:space-between; align-items:end; gap:18px; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); }
+    .facial-price-box .regular { color:rgba(255,255,255,.55); text-decoration:line-through; font-size:.75rem; }
+    .facial-price-box .special { color:var(--gold-2); font-family:"Cormorant Garamond",serif; font-size:2.45rem; font-weight:700; line-height:1; text-align:right; }
+    .facial-price-box .special small { display:block; font-family:"Inter",sans-serif; font-size:.56rem; text-transform:uppercase; letter-spacing:.1em; }
+    .facial-steps-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; padding:22px; background:#f4eee3; color:var(--ink); }
+    .facial-step { background:#fff; border:1px solid var(--line); border-radius:16px; padding:17px; }
+    .facial-step b { display:block; font-family:"Cormorant Garamond",serif; font-size:1.23rem; margin:6px 0 7px; }
+    .facial-step p { margin:0; color:var(--muted); font-size:.72rem; line-height:1.48; }
+    .serum-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px; }
+    .serum-card { padding:22px; border-radius:20px; background:#fff; border:1px solid var(--line); }
+    .serum-card h5 { font-family:"Cormorant Garamond",serif; font-size:1.55rem; margin:4px 0 10px; }
+    .serum-card p, .serum-card li { color:var(--muted); font-size:.78rem; }
+    .serum-card ul { padding-left:18px; margin:10px 0 0; }
+    .facial-addon { margin-top:18px; padding:24px; border-radius:22px; background:#fff; border:1px solid var(--line); }
+    .facial-addon h4 { font-family:"Cormorant Garamond",serif; font-size:1.9rem; margin:6px 0 10px; }
+    .facial-addon p { color:var(--muted); font-size:.84rem; }
+    .facial-package-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:20px; }
+    .facial-summary { margin-top:22px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+    .facial-summary-item { padding:16px; border-radius:16px; background:#f5efe5; border:1px solid rgba(185,145,84,.18); }
+    .facial-summary-item b { display:block; color:var(--green); font-size:.78rem; margin-bottom:4px; }
+    .facial-summary-item span { color:#966d32; font-family:"Cormorant Garamond",serif; font-size:1.5rem; font-weight:700; line-height:1.05; }
+    @media (max-width:900px) {
+      .facial-detail-head { grid-template-columns:1fr; }
+      .facial-detail-media { min-height:320px; }
+      .facial-steps-grid { grid-template-columns:1fr 1fr; }
+      .facial-summary { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width:760px) {
+      .facial-package-grid { grid-template-columns:1fr; }
+      .serum-grid { grid-template-columns:1fr; }
+      .facial-steps-grid { grid-template-columns:1fr 1fr; padding:14px; gap:8px; }
+      .facial-step { padding:13px; }
+      .facial-step b { font-size:1.05rem; }
+      .facial-step p { font-size:.66rem; }
+    }
+    @media (max-width:430px) {
+      .facial-detail-media { min-height:260px; }
+      .facial-detail-copy { padding:25px 20px; }
+      .facial-price-box { padding:14px; }
+      .facial-price-box .special { font-size:2rem; }
+      .facial-summary { grid-template-columns:1fr 1fr; gap:8px; }
+      .facial-summary-item { padding:12px 10px; }
+      .facial-summary-item b { font-size:.65rem; }
+      .facial-summary-item span { font-size:1.25rem; }
+    }
+
 </style>
 </head>
 <body>
@@ -821,6 +882,18 @@
 <article class="special-card reveal">
 <div class="special-media"><img alt="Massage room for Combo C at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835732207_8.jpg"/><span class="special-badge">Combo Special</span></div>
 <div class="special-body"><h3>Combo C</h3><p>45-minute Full Body Massage plus 30-minute Foot Reflexology.</p><div class="special-pricing"><span class="regular-price">Regular $95</span><span class="special-price">$75</span></div><div class="service-note">75 Minutes</div></div>
+</article>
+<article class="special-card featured reveal">
+<div class="special-media"><img alt="Facial treatment room for Signature Hydro Facial at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835731325_5.jpg"/><span class="special-badge">Facial Special</span></div>
+<div class="special-body"><h3>Signature Hydro Facial</h3><p>Advanced cleansing, Aqua facial exfoliation, extraction, hydrating serum care and an organic facial mask.</p><div class="special-pricing"><span class="regular-price">Regular $180</span><span class="special-price">$120</span></div></div>
+</article>
+<article class="special-card reveal">
+<div class="special-media"><img alt="Facial treatment room for massage and Signature Facial package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835723161_6.jpg"/><span class="special-badge">Massage + Facial</span></div>
+<div class="special-body"><h3>60-Min Massage + Signature Facial</h3><p>60-minute Signature Full Body Massage followed by the Signature Facial treatment.</p><div class="special-pricing"><span class="regular-price">Regular $150</span><span class="special-price">$138</span></div></div>
+</article>
+<article class="special-card featured reveal">
+<div class="special-media"><img alt="Hydro facial treatment room for massage and Hydro Facial package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835730369_4.jpg"/><span class="special-badge">Featured Facial Package</span></div>
+<div class="special-body"><h3>60-Min Massage + Hydro Facial</h3><p>60-minute Signature Full Body Massage combined with the featured Signature Hydro Facial Treatment.</p><div class="special-pricing"><span class="regular-price">Regular $245</span><span class="special-price">$168</span></div></div>
 </article>
 <article class="special-card reveal">
 <div class="special-media"><img alt="Massage and Table Shower room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835896732_1.jpg"/><span class="special-badge">Spa Package</span></div>
@@ -948,7 +1021,7 @@
 </div>
 <div class="service-disclaimer reveal"><strong>Pricing note:</strong> Prices are displayed only where Mega Zing SPA supplied a specific service time and price. Recommendation-only services without confirmed pricing are presented without an invented price. Please call to confirm current promotions and availability.</div>
 <nav aria-label="Service categories" class="category-nav reveal">
-<a href="#massage-menu">Massage</a><a href="#specialty-menu">Specialty Massage</a><a href="#combo-menu">Combo Massage</a><a href="#table-shower-menu">Table Shower</a><a href="#scrub-menu">Body Scrub</a><a href="#beauty-menu">Beauty Care</a><a href="#packages-menu">Spa Packages</a>
+<a href="#massage-menu">Massage</a><a href="#specialty-menu">Specialty Massage</a><a href="#combo-menu">Combo Massage</a><a href="#table-shower-menu">Table Shower</a><a href="#scrub-menu">Body Scrub</a><a href="#beauty-menu">Facial &amp; Skin Care</a><a href="#packages-menu">Spa Packages</a>
 </nav>
 <section class="service-category" id="massage-menu">
 <div class="service-category-head reveal"><div><div class="eyebrow">Professional Massage Services</div><h3>Traditional Eastern Techniques Meet Western Massage Therapy</h3></div><p>Our therapists may combine different techniques according to each guest’s needs, preferences and comfort.</p></div>
@@ -988,12 +1061,41 @@
 <div class="service-info-box reveal"><strong>Important Service Information:</strong> Foot Scrub and Back Scrub are available only as add-on services with a massage treatment and cannot be booked separately. Both are performed in regular massage rooms. Scrub treatments are performed within the scheduled massage session and do not extend the total session duration. Additional charges apply.</div>
 </section>
 <section class="service-category" id="beauty-menu">
-<div class="service-category-head reveal"><div><div class="eyebrow">Beauty Care</div><h3>Facial &amp; skincare services.</h3></div><p>These beauty services are established Mega Zing SPA offerings. The latest standalone pricing for these treatments was not included in the new pricing text, so please call for current details.</p></div>
+<div class="service-category-head reveal"><div><div class="eyebrow">Facial &amp; Skin Care Treatments</div><h3>Our featured facial experience.</h3></div><p>Refresh your skin. Restore hydration. Enjoy relaxation. Guests may choose an individual facial treatment or combine facial care with our Signature Full Body Massage.</p></div>
+<p class="facial-intro reveal">At Mega Zing SPA, our facial treatments are designed to cleanse, exfoliate, hydrate and refresh the skin using gentle skin care techniques and carefully selected products.</p>
 <div class="menu-grid">
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Beauty treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835730369_4.jpg"/><span class="room-label">Beauty Treatment Room</span></div><div class="menu-card-body"><span class="menu-kicker">Beauty Care</span><h4>Microdermabrasion Facial</h4><p>A facial service offered by Mega Zing SPA. Call for current treatment timing, details and pricing.</p><div class="menu-facts"><span class="menu-duration">Call for treatment time</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Beauty treatment room with equipment at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835731325_5.jpg"/><span class="room-label">Beauty Treatment Room</span></div><div class="menu-card-body"><span class="menu-kicker">Beauty Care</span><h4>Hydra-facial Aquadermabrasion</h4><p>A facial service offered by Mega Zing SPA. Call for current treatment timing, details and pricing.</p><div class="menu-facts"><span class="menu-duration">Call for treatment time</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
-<article class="menu-card reveal"><div class="menu-card-media"><img alt="Spa beauty treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835723161_6.jpg"/><span class="room-label">Beauty Treatment Room</span></div><div class="menu-card-body"><span class="menu-kicker">Signature Facial</span><h4>Signature Rejuvenation Facial</h4><p>Mega Zing SPA’s signature facial option. Call for current treatment timing, details and pricing.</p><div class="menu-facts"><span class="menu-duration">Call for treatment time</span><span class="menu-price"><small>Price</small>Call</span></div></div></article>
+<article class="menu-card reveal">
+<div class="menu-card-media"><img alt="Facial treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835723161_6.jpg"/><span class="room-label">Facial Treatment Room</span></div>
+<div class="menu-card-body"><span class="menu-kicker">Signature Facial</span><h4>Essential Facial Cleansing &amp; Skin Care</h4><p>A simple, relaxing facial experience with essential cleansing, gentle exfoliation and moisturizing skin care.</p><div class="facial-card-steps"><div class="facial-card-step"><b>Step 1</b> Makeup Removal &amp; Cleansing</div><div class="facial-card-step"><b>Step 2</b> Gentle Exfoliation</div><div class="facial-card-step"><b>Step 3</b> Facial Mask</div></div><div class="menu-facts"><span class="menu-duration">Signature Facial</span><span class="menu-price"><small>Price</small>$85</span></div></div>
+</article>
+<article class="menu-card reveal">
+<div class="menu-card-media"><img alt="Hydro facial treatment room and equipment at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835731325_5.jpg"/><span class="room-label">Aqua Facial Equipment</span></div>
+<div class="menu-card-body"><span class="menu-kicker">Featured Facial Treatment</span><h4>Signature Hydro Facial Treatment</h4><p>Advanced facial cleansing, specialized Aqua facial exfoliation, extraction, hydrating skin care and a choice of two included serum treatments.</p><div class="facial-card-steps"><div class="facial-card-step"><b>Included</b> Warm Anti-Aging or Cooling Hydrating Serum</div><div class="facial-card-step"><b>Finish</b> Organic Facial Mask</div></div><div class="menu-facts"><span class="menu-duration">Manager’s Special</span><span class="price-stack"><span class="label">Special</span><span class="was">Regular $180</span><span class="now">$120</span></span></div></div>
+</article>
 </div>
+
+<div class="facial-detail reveal">
+<div class="facial-detail-head"><div class="facial-detail-media"><img alt="Signature Hydro Facial treatment room at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835730369_4.jpg"/></div><div class="facial-detail-copy"><div class="eyebrow">Signature Hydro Facial Treatment</div><h4>Advanced Cleansing, Exfoliation &amp; Hydration</h4><p>Our featured Hydro Facial combines facial cleansing, specialized Aqua facial equipment, gentle exfoliation and hydrating skin care products. It is designed to help remove surface impurities, improve the appearance of dull skin and leave the skin feeling refreshed and hydrated.</p><div class="facial-price-box"><div><div class="regular">Regular Price $180</div><span>Choose either included serum option at no additional charge.</span></div><div class="special"><small>Manager’s Special</small>$120</div></div></div></div>
+<div class="facial-steps-grid"><article class="facial-step"><span class="step-num">Step 1</span><b>Cleansing &amp; Makeup Removal</b><p>Gentle cleansing removes makeup, excess surface oil and everyday impurities.</p></article><article class="facial-step"><span class="step-num">Step 2</span><b>Aqua Facial Exfoliation</b><p>Specialized Aqua facial equipment provides gentle exfoliation to remove dead skin cells and surface buildup.</p></article><article class="facial-step"><span class="step-num">Step 3</span><b>Cleansing &amp; Extraction</b><p>A cleansing and extraction step helps remove surface impurities and buildup, adjusted for skin condition and comfort.</p></article><article class="facial-step"><span class="step-num">Step 4</span><b>Hydrating Serum Care</b><p>Choose a warm anti-aging or cooling hydrating serum treatment, both included in the Hydro Facial price.</p></article><article class="facial-step"><span class="step-num">Step 5</span><b>Organic Facial Mask</b><p>An organic facial mask completes the treatment with an additional moisturizing and refreshing experience.</p></article></div>
+</div>
+
+<div class="serum-grid reveal">
+<article class="serum-card"><div class="menu-kicker">Option 1</div><h5>Warm Anti-Aging Serum Treatment</h5><p>A gentle warming applicator helps distribute specially selected anti-aging serum evenly over the skin.</p><ul><li>Helps improve the appearance of fine lines and wrinkles.</li><li>Helps skin look smoother and firmer.</li><li>Supports a more radiant-looking complexion.</li><li>Leaves skin feeling nourished and refreshed.</li></ul></article>
+<article class="serum-card"><div class="menu-kicker">Option 2</div><h5>Cooling Hydrating Serum Treatment</h5><p>A cooling applicator provides a refreshing sensation while helping distribute moisturizing serum over the skin.</p><ul><li>Helps replenish skin moisture.</li><li>Helps relieve the feeling of dryness.</li><li>Leaves skin feeling softer and smoother.</li><li>Supports a hydrated, healthy-looking complexion.</li></ul></article>
+</div>
+
+<article class="facial-addon reveal"><div class="menu-kicker">Optional Add-On Service</div><h4>Eye Care Treatment</h4><p>Special care for the delicate eye area. This optional treatment is designed to nourish, moisturize and refresh the skin around the eyes while providing a comfortable skin care experience.</p><div class="service-info-box"><strong>Additional charge applies.</strong> Please ask our staff for current Eye Care Treatment details and pricing.</div></article>
+
+<div class="service-category-head reveal" style="margin-top:42px"><div><div class="eyebrow">Massage &amp; Facial Spa Packages</div><h3>Relax your body. Refresh your skin.</h3></div><p>Enjoy body relaxation and facial skin care during one spa visit.</p></div>
+<div class="facial-package-grid">
+<article class="package-card reveal"><div class="package-media"><img alt="Mega Zing SPA treatment room for massage and Signature Facial package" loading="lazy" src="https://img.dingliuads.com/file/1794835729426_9.jpg"/></div><div class="package-content"><span class="package-tag">Package 1</span><h4>Signature Full Body Massage + Signature Facial</h4><p>Enjoy a relaxing full-body massage followed by refreshing facial care.</p><ul><li>60-Minute Signature Full Body Massage</li><li>Signature Facial Treatment</li></ul><div class="package-prices"><span class="regular">Regular $150</span><span class="special"><small>Manager’s Special</small>$138</span></div></div></article>
+<article class="package-card featured reveal"><div class="package-media"><img alt="Mega Zing SPA facial treatment room for massage and Hydro Facial package" loading="lazy" src="https://img.dingliuads.com/file/1794835731325_5.jpg"/></div><div class="package-content"><span class="package-tag">Package 2 · Featured Special</span><h4>Signature Full Body Massage + Hydro Facial Treatment</h4><p>Signature Full Body Massage combined with our featured Hydro Facial Treatment.</p><ul><li>60-Minute Signature Full Body Massage</li><li>Signature Hydro Facial Treatment</li><li>Warm Anti-Aging or Cooling Hydrating Serum</li><li>Organic Facial Mask</li></ul><div class="package-prices"><span class="regular">Regular $245</span><span class="special"><small>Manager’s Special</small>$168</span></div></div></article>
+</div>
+
+<div class="why-grid reveal"><article class="why-card"><strong>Gentle Cleansing</strong><span>Helps remove everyday surface impurities and refresh the skin.</span></article><article class="why-card"><strong>Exfoliation</strong><span>Gentle exfoliation helps remove dead skin cells and improve the feel of the skin.</span></article><article class="why-card"><strong>Hydration</strong><span>Hydrating products support softer, smoother and more comfortable skin.</span></article><article class="why-card"><strong>Personalized Care</strong><span>Facial treatments are adjusted according to the guest’s skin condition and comfort.</span></article><article class="why-card"><strong>Professional Facial Equipment</strong><span>The Hydro Facial uses specialized Aqua facial equipment for gentle exfoliation and skin care.</span></article><article class="why-card"><strong>Massage &amp; Facial Packages</strong><span>A convenient way to enjoy massage and facial care during one visit.</span></article></div>
+
+<div class="facial-summary reveal"><div class="facial-summary-item"><b>Signature Facial</b><span>$85</span></div><div class="facial-summary-item"><b>Signature Hydro Facial</b><span>$120 Special</span></div><div class="facial-summary-item"><b>Massage + Signature Facial</b><span>$138 Special</span></div><div class="facial-summary-item"><b>Massage + Hydro Facial</b><span>$168 Special</span></div></div>
+<div class="special-actions reveal"><a class="btn btn--gold" href="tel:+19099665588">Call Now · 909-966-5588</a></div>
 </section>
 <section class="service-category" id="packages-menu">
 <div class="service-category-head reveal"><div><div class="eyebrow">Signature Massage &amp; Table Shower Packages</div><h3>Relax your muscles. Refresh your skin.</h3></div><p>Specialty packages combining professional massage with refreshing Table Shower body care during one spa visit.</p></div>
@@ -1100,7 +1202,7 @@
 <div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Do you offer couples massage?</span><span>+</span></button><div class="faq-a"><div><p>Yes. Couples massage is one of our specialties. Mega Zing SPA features three private couples massage rooms, providing a comfortable and relaxing environment for two guests to enjoy their treatments together. Advance reservations are highly recommended.</p></div></div></div>
 <div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Can I request a specific massage therapist?</span><span>+</span></button><div class="faq-a"><div><p>Absolutely. If you have a preferred massage therapist, please let us know when making your appointment. We will do our best to accommodate your request based on therapist availability. We recommend booking in advance.</p></div></div></div>
 <div class="faq-item"><button aria-expanded="false" class="faq-q"><span>How early should I arrive?</span><span>+</span></button><div class="faq-a"><div><p>We recommend arriving approximately 5 minutes before your appointment to allow time for check-in and discussing your massage preferences.</p></div></div></div>
-<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>What services do you offer?</span><span>+</span></button><div class="faq-a"><div><p>Mega Zing SPA offers massage, spa and beauty treatments including Swedish Massage, Deep Tissue Massage, Focus Massage, Couples Massage, Table Shower, Body &amp; Foot Scrub, and Facial &amp; Beauty Treatments. Please explore our Services &amp; Pricing section for details or call <a href="tel:+19099665588">(909) 966-5588</a> for assistance.</p></div></div></div>
+<div class="faq-item"><button aria-expanded="false" class="faq-q"><span>What services do you offer?</span><span>+</span></button><div class="faq-a"><div><p>Mega Zing SPA offers a variety of massage, spa, and beauty treatments designed to help you relax, refresh, and rejuvenate. Our services include Swedish Massage, Deep Tissue Massage, Focus Massage, Couples Massage, Hot Stone Massage, Table Shower, Body &amp; Foot Scrub, and Facial &amp; Beauty Treatments. Please explore our Services &amp; Pricing section for details or call <a href="tel:+19099665588">(909) 966-5588</a> for assistance.</p></div></div></div>
 <div class="faq-item"><button aria-expanded="false" class="faq-q"><span>Can I get a massage if I have an injury?</span><span>+</span></button><div class="faq-a"><div><p>If you have an injury or health concern, please contact the spa before your visit and follow the guidance of your healthcare professional when appropriate. Massage services are intended for relaxation and comfort and are not medical treatment.</p></div></div></div>
 </div>
 </div>
