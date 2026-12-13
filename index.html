@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Mega Zing SPA in San Dimas, CA — full body massage, foot reflexology, Basic Facial Care, Signature Hydro Facial Treatment, massage and facial spa packages, gift certificates and customer rewards." name="description"/>
+<meta content="Mega Zing SPA in San Dimas, CA — full body massage, foot reflexology, Signature Facial, Signature Hydro Facial Treatment, massage and facial spa packages, gift certificates and customer rewards." name="description"/>
 <meta content="#0f241f" name="theme-color"/>
 <title>Mega Zing SPA | San Dimas, CA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -932,6 +932,23 @@
       .beauty-book-tile strong { font-size:2rem; }
     }
 
+
+    /* Latest facial treatment menu: visible price overview, linked to full details. */
+    .beauty-quick-prices { margin-top:36px; }
+    #beauty-quick-title, .beauty-package[id] { scroll-margin-top:110px; }
+    .beauty-quick-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+    .beauty-quick-card { display:flex; flex-direction:column; align-items:flex-start; min-width:0; padding:20px; background:#fff; border:1px solid rgba(141,106,50,.22); border-radius:18px; box-shadow:0 8px 22px rgba(16,35,31,.05); transition:border-color .2s ease,box-shadow .2s ease; }
+    .beauty-quick-card:hover,.beauty-quick-card:focus-visible { border-color:#9a773e; box-shadow:0 8px 24px rgba(16,35,31,.13); }
+    .beauty-quick-card h4 { margin:0 0 12px; font-size:.9rem; line-height:1.4; }
+    .beauty-quick-card span { margin-top:auto; color:#625e54; font-size:.76rem; }
+    .beauty-quick-card strong { font-family:"Cormorant Garamond",serif; font-size:2.4rem; color:#8d672e; line-height:1.15; }
+    .beauty-quick-card small { color:#735523; font-size:.72rem; font-weight:700; }
+    .beauty-quick-note { font-size:.86rem; color:var(--muted); margin:13px 0 0; }
+    .beauty-quick-note a { text-decoration:underline; text-underline-offset:3px; }
+    .beauty-quick-prices + .beauty-nav { margin-top:22px; }
+    @media (max-width:900px) { .beauty-quick-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:760px) { #beauty-quick-title,.beauty-package[id] { scroll-margin-top:90px; } .beauty-quick-card { padding:14px 12px; } .beauty-quick-card h4 { font-size:.82rem; } .beauty-quick-card strong { font-size:2.05rem; } }
+
 </style>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.faq-a{grid-template-rows:1fr!important}</style></noscript>
 </head>
@@ -1033,8 +1050,8 @@
 <div class="special-body"><h3>Signature Hydro Facial</h3><p>Advanced cleansing, Aqua facial exfoliation, extraction, hydrating serum care and an organic facial mask.</p><div class="special-pricing"><span class="regular-price">Regular $180</span><span class="special-price">$120</span></div><a class="call-inline" href="#beauty-hydro">Full Hydro Facial Details</a></div>
 </article>
 <article class="special-card reveal">
-<div class="special-media"><img alt="Facial treatment room for massage and Basic Facial Care package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835723161_6.jpg"/><span class="special-badge">Massage + Facial</span></div>
-<div class="special-body"><h3>60-Min Massage + Basic Facial Care</h3><p>60-minute Signature Full Body Massage followed by Basic Facial Care.</p><div class="special-pricing"><span class="regular-price">Regular $150</span><span class="special-price">$138</span></div></div>
+<div class="special-media"><img alt="Facial treatment room for massage and Signature Facial package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835723161_6.jpg"/><span class="special-badge">Massage + Facial</span></div>
+<div class="special-body"><h3>60-Min Massage + Signature Facial</h3><p>60-minute Signature Full Body Massage followed by Signature Facial.</p><div class="special-pricing"><span class="regular-price">Regular $150</span><span class="special-price">$138</span></div></div>
 </article>
 <article class="special-card featured reveal">
 <div class="special-media"><img alt="Hydro facial treatment room for massage and Hydro Facial package at Mega Zing SPA" loading="lazy" src="https://img.dingliuads.com/file/1794835730369_4.jpg"/><span class="special-badge">Featured Facial Package</span></div>
@@ -1061,29 +1078,41 @@
   <div class="container">
     <header class="beauty-header">
       <div>
-        <div class="eyebrow">FACIAL &amp; SKIN CARE TREATMENTS</div>
+        <div class="eyebrow">Beauty &amp; Facials</div>
+        <div class="beauty-kicker">FACIAL &amp; SKIN CARE TREATMENTS</div>
         <div class="beauty-kicker">OUR FEATURED FACIAL EXPERIENCE</div>
         <h2 class="section-title" id="beauty-title">Refresh Your Skin. Restore Hydration. Enjoy Relaxation.</h2>
         <div class="beauty-intro"><p>At Mega Zing SPA, we offer relaxing facial treatments designed to cleanse, exfoliate, hydrate, and refresh the skin.</p>
 <p>Our facial services combine gentle skin care techniques with carefully selected products to provide a comfortable and refreshing experience.</p>
 <p>Guests may choose an individual facial treatment or combine facial care with our Signature Full Body Massage.</p></div>
-        <div class="beauty-actions"><a class="btn btn--gold" href="#beauty-book">View Facial Prices</a><a class="btn btn--ghost" href="tel:+19099665588">Call (909) 966-5588</a></div>
+        <div class="beauty-actions"><a class="btn btn--gold" href="#beauty-quick-title">View Facial Prices</a><a class="btn btn--ghost" href="tel:+19099665588">Call (909) 966-5588</a></div>
       </div>
       <div class="beauty-hero-photo"><img src="https://img.dingliuads.com/file/1794835731325_5.jpg" alt="Private treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div>
     </header>
+    <div class="beauty-quick-prices" aria-labelledby="beauty-quick-title">
+      <h3 id="beauty-quick-title" class="beauty-subtitle">Facial Treatments &amp; Pricing</h3>
+      <div class="beauty-quick-grid">
+        <a class="beauty-quick-card" href="#beauty-basic"><h4>Signature Facial</h4><span>Price</span><strong>$85</strong><small>View treatment details</small></a>
+        <a class="beauty-quick-card" href="#beauty-hydro"><h4>Signature Hydro Facial Treatment</h4><span>Regular Price: <del>$180</del></span><strong>$120</strong><small>Manager’s Special</small></a>
+        <a class="beauty-quick-card" href="#beauty-package-1"><h4>60-Minute Massage + Signature Facial</h4><span>Regular Price: <del>$150</del></span><strong>$138</strong><small>Manager’s Special</small></a>
+        <a class="beauty-quick-card" href="#beauty-package-2"><h4>60-Minute Massage + Hydro Facial Treatment</h4><span>Regular Price: <del>$245</del></span><strong>$168</strong><small>Manager’s Special</small></a>
+      </div>
+      <p class="beauty-quick-note">Eye Care Treatment is available for an additional charge. <a href="#beauty-eye">Please ask our staff for details.</a></p>
+    </div>
     <nav class="beauty-nav" aria-label="Facial and skin care categories">
-      <a href="#beauty-basic">Basic Facial Care · $80</a>
-      <a href="#beauty-hydro">Hydro Facial · $120 Special</a>
+      <a href="#beauty-basic">Signature Facial</a>
+      <a href="#beauty-hydro">Hydro Facial</a>
       <a href="#beauty-eye">Optional Eye Care</a>
       <a href="#beauty-packages">Massage &amp; Facial Packages</a>
       <a href="#beauty-benefits">Why Choose Us</a>
+      <a href="#beauty-book">Book Your Facial Experience</a>
     </nav>
 
     <section id="beauty-basic" class="beauty-block" aria-labelledby="beauty-basic-title">
       <div class="beauty-treatment-head">
         <div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835723161_6.jpg" alt="Private treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div>
-        <div class="beauty-treatment-copy"><div class="beauty-kicker">01 · Facial Care</div><h3 id="beauty-basic-title">Basic Facial Care</h3><h4>Essential Facial Cleansing &amp; Skin Care</h4><p>Our Basic Facial Care treatment provides essential cleansing, gentle exfoliation, and moisturizing skin care.</p>
-<p>This treatment is suitable for guests who want a simple, relaxing facial experience.</p><div class="beauty-price"><div><span>Price</span></div><strong>$80</strong></div><a class="btn btn--dark" href="tel:+19099665588">Book Basic Facial Care</a></div>
+        <div class="beauty-treatment-copy"><div class="beauty-kicker">01 · Facial Care</div><h3 id="beauty-basic-title">Signature Facial</h3><h4>Essential Facial Cleansing &amp; Skin Care</h4><p>Our Signature Facial treatment provides essential cleansing, gentle exfoliation, and moisturizing skin care.</p>
+<p>This treatment is suitable for guests who want a simple, relaxing facial experience.</p><div class="beauty-price"><div><span>Price</span></div><strong>$85</strong></div><a class="btn btn--dark" href="tel:+19099665588">Book Signature Facial</a></div>
       </div>
       <div class="beauty-block-content"><h4 class="beauty-subtitle">Treatment Steps</h4><ol class="beauty-step-grid"><li class="beauty-step"><h5>Step 1 — Makeup Removal &amp; Cleansing</h5><p>The treatment begins with gentle cleansing to remove makeup, surface oil, and everyday impurities.</p>
 <p>This prepares the skin for the following skin care steps.</p></li><li class="beauty-step"><h5>Step 2 — Gentle Exfoliation</h5><p>A gentle exfoliating treatment helps remove dead skin cells from the skin’s surface.</p>
@@ -1096,7 +1125,7 @@
         <div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835730369_4.jpg" alt="Private treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div>
         <div class="beauty-treatment-copy"><div class="beauty-kicker">02 · OUR FEATURED FACIAL TREATMENT</div><h3 id="beauty-hydro-title">Signature Hydro Facial Treatment</h3><h4>Advanced Facial Cleansing, Exfoliation &amp; Hydration</h4><p>Our Signature Hydro Facial Treatment is one of our featured facial services.</p>
 <p>This treatment combines facial cleansing, specialized Aqua facial equipment, gentle exfoliation, and hydrating skin care products.</p>
-<p>It is designed to help remove surface impurities, improve the appearance of dull skin, and leave the skin feeling refreshed and hydrated.</p><div class="beauty-price"><div><span>Regular Price: <del>$180</del></span><b>Manager’s Special</b></div><strong>$120</strong></div><a class="btn btn--gold" href="tel:+19099665588">Book Hydro Facial</a></div>
+<p>It is designed to help remove surface impurities, improve the appearance of dull skin, and leave the skin feeling refreshed and hydrated.</p><div class="beauty-price"><div><span>Regular Price: <del>$180</del></span><b>Manager’s Special · Special Price</b></div><strong>$120</strong></div><a class="btn btn--gold" href="tel:+19099665588">Book Hydro Facial</a></div>
       </div>
       <div class="beauty-block-content">
         <h4 class="beauty-subtitle">Our Hydro Facial Experience</h4>
@@ -1130,8 +1159,8 @@
     <section class="beauty-group" id="beauty-packages" aria-labelledby="beauty-packages-title">
       <div class="beauty-kicker">04 · MASSAGE &amp; FACIAL SPA PACKAGES</div><h3 id="beauty-packages-title">Relax Your Body. Refresh Your Skin.</h3><p>Our massage and facial combination packages allow guests to enjoy both body relaxation and facial skin care during one spa visit.</p>
       <div class="beauty-package-grid">
-        <article class="beauty-package"><div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835729426_9.jpg" alt="Treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div><div class="beauty-package-body"><div class="beauty-kicker">PACKAGE 1</div><h4>Signature Full Body Massage + Basic Facial Care</h4><p>Enjoy a relaxing full-body massage followed by refreshing facial care.</p><p class="beauty-benefits-label">Includes:</p><ul><li>60-Minute Signature Full Body Massage</li><li>Basic Facial Care Treatment</li></ul><div class="beauty-price"><div><span>Regular Price: <del>$150</del></span><b>Manager’s Special</b></div><strong>$138</strong></div><a class="btn btn--dark" href="tel:+19099665588">Call to Book</a></div></article>
-        <article class="beauty-package"><div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835731325_5.jpg" alt="Treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div><div class="beauty-package-body"><div class="beauty-kicker">PACKAGE 2 — FEATURED SPECIAL</div><h4>Signature Full Body Massage + Hydro Facial Treatment</h4><p>Enjoy our Signature Full Body Massage combined with our featured Hydro Facial Treatment.</p><p class="beauty-benefits-label">Includes:</p><ul><li>60-Minute Signature Full Body Massage</li><li>Signature Hydro Facial Treatment</li></ul><p>The facial treatment combines cleansing, Aqua exfoliation, extraction, a choice of warm anti-aging or cooling hydrating serum treatment, and an organic facial mask.</p><div class="beauty-price"><div><span>Regular Price: <del>$245</del></span><b>Manager’s Special</b></div><strong>$168</strong></div><a class="btn btn--dark" href="tel:+19099665588">Call to Book</a></div></article>
+        <article class="beauty-package" id="beauty-package-1"><div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835729426_9.jpg" alt="Treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div><div class="beauty-package-body"><div class="beauty-kicker">PACKAGE 1</div><h4>Signature Full Body Massage + Signature Facial</h4><p>Enjoy a relaxing full-body massage followed by refreshing facial care.</p><p class="beauty-benefits-label">Includes:</p><ul><li>60-Minute Signature Full Body Massage</li><li>Signature Facial Treatment</li></ul><div class="beauty-price"><div><span>Regular Price: <del>$150</del></span><b>Manager’s Special</b></div><strong>$138</strong></div><a class="btn btn--dark" href="tel:+19099665588">Call to Book</a></div></article>
+        <article class="beauty-package" id="beauty-package-2"><div class="beauty-photo"><img src="https://img.dingliuads.com/file/1794835731325_5.jpg" alt="Treatment room at Mega Zing SPA" loading="lazy" decoding="async"/><span class="beauty-photo-label">Mega Zing SPA · Treatment Room</span></div><div class="beauty-package-body"><div class="beauty-kicker">PACKAGE 2 — FEATURED SPECIAL</div><h4>Signature Full Body Massage + Hydro Facial Treatment</h4><p>Enjoy our Signature Full Body Massage combined with our featured Hydro Facial Treatment.</p><p class="beauty-benefits-label">Includes:</p><ul><li>60-Minute Signature Full Body Massage</li><li>Signature Hydro Facial Treatment</li></ul><p>The facial treatment combines cleansing, Aqua exfoliation, extraction, a choice of warm anti-aging or cooling hydrating serum treatment, and an organic facial mask.</p><div class="beauty-price"><div><span>Regular Price: <del>$245</del></span><b>Manager’s Special</b></div><strong>$168</strong></div><a class="btn btn--dark" href="tel:+19099665588">Call to Book</a></div></article>
       </div>
     </section>
 
@@ -1142,7 +1171,7 @@
 
     <section class="beauty-book" id="beauty-book" aria-labelledby="beauty-book-title">
       <div class="eyebrow">MEGA ZING SPA</div><h3 id="beauty-book-title">Book Your Facial Experience</h3>
-      <div class="beauty-book-grid"><div class="beauty-book-tile"><h4>Basic Facial Care</h4><span>Price</span><strong>$80</strong></div><div class="beauty-book-tile"><h4>Signature Hydro Facial Treatment</h4><span>Regular Price: $180</span><strong>$120</strong><small>Manager’s Special</small></div><div class="beauty-book-tile"><h4>60-Minute Massage + Basic Facial Care</h4><span>Regular Price: $150</span><strong>$138</strong><small>Manager’s Special</small></div><div class="beauty-book-tile"><h4>60-Minute Massage + Hydro Facial Treatment</h4><span>Regular Price: $245</span><strong>$168</strong><small>Manager’s Special</small></div></div>
+      <div class="beauty-book-grid"><div class="beauty-book-tile"><h4>Signature Facial</h4><span>Price</span><strong>$85</strong></div><div class="beauty-book-tile"><h4>Signature Hydro Facial Treatment</h4><span>Regular Price: $180</span><strong>$120</strong><small>Manager’s Special</small></div><div class="beauty-book-tile"><h4>60-Minute Massage + Signature Facial</h4><span>Regular Price: $150</span><strong>$138</strong><small>Manager’s Special</small></div><div class="beauty-book-tile"><h4>60-Minute Massage + Hydro Facial Treatment</h4><span>Regular Price: $245</span><strong>$168</strong><small>Manager’s Special</small></div></div>
       <div class="beauty-book-footer"><div><p><strong>MEGA ZING SPA</strong><br/>728 W. Arrow Hwy<br/>San Dimas, CA 91773</p><p>Please confirm treatment details, availability, and current promotional pricing when booking.</p></div><a class="btn btn--gold" href="tel:+19099665588">Call Now · (909) 966-5588</a></div>
     </section>
   </div>
